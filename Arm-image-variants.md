@@ -1,6 +1,6 @@
 As per CXARM 9.60.4, the following Container images are readily available:
 
-| Container image | Description 
+| Container image variant | Description 
 | - | -
 | `ghcr.io/iarsystems/arm:<version>-minimal`    | Minimal image: only the bare essential build tools.
 | `ghcr.io/iarsystems/arm:<version>-base`       | Base image: includes `cstat`, `iarbuild`, and `cspybat`.
