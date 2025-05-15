@@ -1,6 +1,6 @@
 Below you will find a compendium with a selection of examples on how to use container images for the IAR Build Tools for Arm on GitHub Actions.
 
-### Fetch only the base image
+### Fetch only the latest base image
 ```yaml
 jobs:
   job-name:
