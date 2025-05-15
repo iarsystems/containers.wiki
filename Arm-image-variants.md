@@ -11,4 +11,4 @@ As per CXARM 9.60.4, the following Container images are readily available:
 | `ghcr.io/iarsystems/arm:<version>-st`         | Base image + ST Micro device support.
 | `ghcr.io/iarsystems/arm:<version>-ti`         | Base image + Texas Instruments device support.
 | `ghcr.io/iarsystems/arm:<version>-additional` | Base image with remaining vendor-specific device support.
-| `ghcr.io/iarsystems/arm:<version>-windows`    |
+| `ghcr.io/iarsystems/arm:<version>-windows`    | Full image with all devices supported, for Windows Hyper-V backend.
