@@ -3,6 +3,7 @@ Welcome to the /containers' Cookbook.
 ## Cookbook
 ### Arm
 - [GitHub Actions usage cenarios](GitHub-Actions-usage-scenarios)
+- [Arm image variants](Arm-image-variants)
 
 ### General
 - [Customizing a container image](Customizing-a-container-image)
