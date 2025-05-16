@@ -1,1 +1,1 @@
-This is the _/containers_ cookbook. Back to [Home](https://github.com/iarsystems/containers/wiki/Cookbook).
+This is the _/containers_ cookbook. Back to [Home](https://github.com/iarsystems/containers/wiki/).
