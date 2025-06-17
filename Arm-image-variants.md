@@ -1,4 +1,4 @@
-As per CXARM 9.60.4, the following Container images are readily available:
+As per CXARM 9.70.1, the following Container images are readily available:
 
 | Container image variant | Description 
 | - | -
