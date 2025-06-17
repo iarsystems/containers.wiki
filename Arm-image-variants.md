@@ -2,7 +2,7 @@ As per CXARM 9.60.4, the following Container images are readily available:
 
 | Container image variant | Description 
 | - | -
-| `ghcr.io/iarsystems/arm:<version>-minimal`    | Minimal image: only the bare essential build tools.
+| `ghcr.io/iarsystems/arm:<version>-minimal`    | Minimal image: only the bare essential build tools, including the IAR Assembler, IAR C/C++ Compiler, IAR ILINK Linker, IAR Binary Utilities and, Runtime Libraries.
 | `ghcr.io/iarsystems/arm:<version>-base`       | Base image: `-minimal` with `cstat`, `iarbuild`, and `cspybat`.
 | `ghcr.io/iarsystems/arm:<version>-infineon`   | Base image + Infineon device support.
 | `ghcr.io/iarsystems/arm:<version>-nxp`        | Base image + NXP device support.
