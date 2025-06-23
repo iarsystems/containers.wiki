@@ -4,7 +4,7 @@ As per CXARM 9.70.1, the following Container images are readily available:
 | - | -
 | `ghcr.io/iarsystems/arm:<version>-minimal`    | Minimal image: only the bare essential build tools.
 | `ghcr.io/iarsystems/arm:<version>-base`       | Base image: `-minimal` with `cstat`, `iarbuild`, and `cspybat`.
-| __`ghcr.io/iarsystems/arm:latest`__           | Base image of the latest version available. Pulled by default if image tag is ommited.
+| __`ghcr.io/iarsystems/arm:latest`__           | Base image of the latest version available.<br>Pulled by default if image tag is ommited.
 | `ghcr.io/iarsystems/arm:<version>-infineon`   | Base image + Infineon device support.
 | `ghcr.io/iarsystems/arm:<version>-nxp`        | Base image + NXP device support.
 | `ghcr.io/iarsystems/arm:<version>-microchip`  | Base image + Microchip device support.
