@@ -16,7 +16,7 @@ Using a container from the base image with device support on GitHub Actions. In 
 jobs:
   job-name:
     runs-on: ubuntu-24.04
-    container: ghcr.io/iarsystems/arm:9.70.1-<vendor>
+    container: ghcr.io/iarsystems/arm:9.70.4-<vendor>
     steps:
     # Job steps...
 ```
@@ -27,13 +27,13 @@ Using a container from the base image with device support from multiple vendors 
 jobs:
   job-name-1:
     runs-on: ubuntu-24.04
-    container: ghcr.io/iarsystems/arm:9.70.1-<vendor1>
+    container: ghcr.io/iarsystems/arm:9.70.4-<vendor1>
     steps:
     # Job steps...
 
   job-name-2:
     runs-on: ubuntu-24.04
-    container: ghcr.io/iarsystems/arm:9.70.1-<vendor2>
+    container: ghcr.io/iarsystems/arm:9.70.4-<vendor2>
     steps:
     # Job steps...
 ```
@@ -44,7 +44,7 @@ The minimalistic image is a lightweight variant from the base image that can be 
 jobs:
   job-name:
     runs-on: ubuntu-24.04
-    container: ghcr.io/iarsystems/arm:9.70.1-minimal
+    container: ghcr.io/iarsystems/arm:9.70.4-minimal
     steps:
     # Job steps...
 ```
