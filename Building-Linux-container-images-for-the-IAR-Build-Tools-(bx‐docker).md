@@ -8,4 +8,4 @@ git clone https://github.com/iarsystems/bx-docker.git -b v2025.04
 2. Use the bash script alongside its instructions available in the [v2025.04](https://github.com/iarsystems/bx-docker/tree/v2025.04) tree.
 
 >[!NOTE]
-> The bx-docker repository was rename to containers since its [v2025.06](https://github.com/iarsystems/containers/releases/tag/v2025.06) release.
+> The bx-docker repository was renamed to containers since its [v2025.06](https://github.com/iarsystems/containers/releases/tag/v2025.06) release.
